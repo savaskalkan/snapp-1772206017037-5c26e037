@@ -2,32 +2,32 @@
 
 export const LightTheme = {
   colors: {
-    // Counter app theme - Modern blue and yellow
-    primary: '#2196F3',
-    primaryDark: '#1976D2',
-    primaryLight: '#64B5F6',
-    secondary: '#FFC107',
-    secondaryDark: '#FFA000',
-    secondaryLight: '#FFD54F',
+    // Counter app theme - Dark mode
+    primary: '#64B5F6',
+    primaryDark: '#2196F3',
+    primaryLight: '#90CAF9',
+    secondary: '#FFD54F',
+    secondaryDark: '#FFC107',
+    secondaryLight: '#FFE082',
 
     // Semantic colors
-    success: '#4CAF50',
-    error: '#F44336',
-    warning: '#FF9800',
-    info: '#2196F3',
+    success: '#66BB6A',
+    error: '#EF5350',
+    warning: '#FFA726',
+    info: '#42A5F5',
 
-    // UI colors
-    background: '#F5F7FA',
-    surface: '#FFFFFF',
-    text: '#212121',
-    textSecondary: '#757575',
-    border: '#E0E0E0',
-    disabled: '#BDBDBD',
+    // UI colors - Dark theme
+    background: '#121212',
+    surface: '#1E1E1E',
+    text: '#FFFFFF',
+    textSecondary: '#B0B0B0',
+    border: '#2C2C2C',
+    disabled: '#6E6E6E',
 
     // Modern gradient presets for premium look
     gradient: {
-      primary: ['#2196F3', '#1976D2'],
-      secondary: ['#FFC107', '#FFA000'],
+      primary: ['#64B5F6', '#2196F3'],
+      secondary: ['#FFD54F', '#FFC107'],
       success: ['#11998e', '#38ef7d'],
       info: ['#4facfe', '#00f2fe'],
       warning: ['#fa709a', '#fee140'],
@@ -36,10 +36,10 @@ export const LightTheme = {
     },
     // Glassmorphism colors
     glass: {
-      light: 'rgba(255, 255, 255, 0.1)',
-      medium: 'rgba(255, 255, 255, 0.2)',
-      dark: 'rgba(0, 0, 0, 0.1)',
-      border: 'rgba(255, 255, 255, 0.18)',
+      light: 'rgba(255, 255, 255, 0.05)',
+      medium: 'rgba(255, 255, 255, 0.1)',
+      dark: 'rgba(0, 0, 0, 0.3)',
+      border: 'rgba(255, 255, 255, 0.1)',
     },
   },
   spacing: {
