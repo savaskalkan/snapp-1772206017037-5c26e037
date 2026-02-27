@@ -3,9 +3,9 @@
 export const LightTheme = {
   colors: {
     // Counter app theme - Dark mode
-    primary: '#64B5F6',
-    primaryDark: '#2196F3',
-    primaryLight: '#90CAF9',
+    primary: '#9C27B0',
+    primaryDark: '#7B1FA2',
+    primaryLight: '#BA68C8',
     secondary: '#FFD54F',
     secondaryDark: '#FFC107',
     secondaryLight: '#FFE082',
@@ -26,7 +26,7 @@ export const LightTheme = {
 
     // Modern gradient presets for premium look
     gradient: {
-      primary: ['#64B5F6', '#2196F3'],
+      primary: ['#9C27B0', '#7B1FA2'],
       secondary: ['#FFD54F', '#FFC107'],
       success: ['#11998e', '#38ef7d'],
       info: ['#4facfe', '#00f2fe'],
