@@ -1,0 +1,33 @@
+{
+  "app_name": "SimpleCounter",
+  "navigation_type": "stack",
+  "theme_colors": {
+    "primary": "#2196F3",
+    "secondary": "#FFC107"
+  },
+  "pages": [
+    {
+      "id": "counter",
+      "component_name": "CounterPage",
+      "title": "Counter",
+      "description": "Main counter screen with increment/decrement buttons and display",
+      "type": "core"
+    },
+    {
+      "id": "history",
+      "component_name": "HistoryPage",
+      "title": "History",
+      "description": "View counter history and past sessions",
+      "type": "placeholder",
+      "suggested_prompt": "Add history page to track counter changes over time"
+    },
+    {
+      "id": "settings",
+      "component_name": "SettingsPage",
+      "title": "Settings",
+      "description": "Counter settings like step size, reset options, and themes",
+      "type": "placeholder",
+      "suggested_prompt": "Add settings for counter step size, auto-save, and appearance options"
+    }
+  ]
+}
